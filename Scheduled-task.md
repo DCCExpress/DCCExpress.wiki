@@ -1,5 +1,4 @@
 ```js
-
 if (!Api.tasks.getTask("Task1")) {
 
     const task = Api.tasks.addTask("Task1")
@@ -27,7 +26,7 @@ if (!Api.tasks.getTask("Task1")) {
 
     task.setFunctionMs(3, true, 500)
     task.delay(3000)
-    task.stop()
+    task.stopLoco()
 
     task.waitMs(10000, 20000)
 
@@ -48,17 +47,18 @@ if (!Api.tasks.getTask("Task1")) {
     task.forward(0)
     task.setFunctionMs(3, true, 500)
     task.waitMs(3000, 5000)
-    task.foward(30)
+    task.forward(30)
 
     task.waitForSensor(24, true)
 
     task.setFunctionMs(3, true, 500)
 
     task.delay(3000)
-    task.stop()
+    task.stopLoco()
 
     task.waitMs(10000, 20000)
 
     task.restart()
+
 }
 ```
