@@ -1,6 +1,6 @@
-`
-[dispatcher.js](https://github.com/jungervin/DCCExpress/blob/main/dist/dispatcher.js)
-`
+
+[dist/dispatcher.js](https://github.com/jungervin/DCCExpress/blob/main/dist/dispatcher.js)
+
 
 
 ```js
