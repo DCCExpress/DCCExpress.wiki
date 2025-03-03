@@ -4,19 +4,19 @@ The command center settings can be accessed by clicking the command center icon.
 
 ## Z21
 
-- **Locomotives**
-- **Locomotive Functions**
-- **Turnouts**
-- **Accessory Decoders**
-- **R-BUS Occupancy Detection**: Monitoring track occupancy via R-BUS sensors
+- ✅ **Locomotives** 
+- ✅ **Locomotive Functions**
+- ✅ **Turnouts**
+- ✅ **Accessory Decoders**
+- ✅ **R-BUS Occupancy Detection**: Monitoring track occupancy via R-BUS sensors
 
 ***
 
 ## DCC-EX (TCP)
 
-- **Locomotives**: ```<t cab speed dir>```
-- **Locomotive Functions**: ```<F cab funct state>```
-- **Turnouts**: ```<T id state>```
-Note: The turnout must be preconfigured in DCC-EX, either stored in the EEPROM or defined in myAutomations.h.
-- **Accessory Decoders**: ```<a linear_addr activate>```
+- ✅ **Locomotives**: ```<t cab speed dir>```
+- ✅ **Locomotive Functions**: ```<F cab funct state>```
+- ✅**Turnouts**: ```<T id state>```
+⚠️**Note:** The turnout must be preconfigured in DCC-EX, either stored in the EEPROM or defined in myAutomations.h⚠️
+- ✅**Accessory Decoders**: ```<a linear_addr activate>```
 
