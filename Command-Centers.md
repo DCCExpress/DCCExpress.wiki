@@ -16,6 +16,7 @@ The command center settings can be accessed by clicking the command center icon.
 
 - ✅ **Locomotives**: ```<t cab speed dir>```
 - ✅ **Locomotive Functions**: ```<F cab funct state>```
-- ✅ **Turnouts**: ```<T id state>``` ⚠️**Note:** The turnout must be preconfigured in DCC-EX, either stored in the EEPROM or defined in myAutomations.h⚠️
+- ✅ **Turnouts**: ```<T id state>```
+⚠️**Note:** The turnout must be preconfigured in DCC-EX, either stored in the EEPROM or defined in myAutomations.h⚠️
 - ✅ **Basic Accessory Decoders**: ```<a linear_addr activate>```
 
