@@ -1,0 +1,22 @@
+## Command Centers Overview
+
+The command center settings can be accessed by clicking the command center icon. In the dropdown list, the appropriate command center must be selected, and the corresponding parameters must be configured. After pressing the OK button, the server will attempt to connect to the selected command center.
+
+## Z21
+
+- **Locomotives**
+- **Locomotive Functions**
+- **Turnouts**
+- **Accessory Decoders**
+- **R-BUS Occupancy Detection**: Monitoring track occupancy via R-BUS sensors
+
+***
+
+## DCC-EX (TCP)
+
+- **Locomotives**: ```<t cab speed dir>```
+- **Locomotive Functions**: ```<F cab funct state>```
+- **Turnouts**: ```<T id state>```
+Note: The turnout must be preconfigured in DCC-EX, either stored in the EEPROM or defined in myAutomations.h.
+- **Accessory Decoders**: ```<a linear_addr activate>```
+
