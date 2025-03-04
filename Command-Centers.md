@@ -9,6 +9,7 @@ The command center settings can be accessed by clicking the command center icon.
 - ✅ **Turnouts**
 - ✅ **Basic Accessory Decoders**
 - ✅ **R-BUS Occupancy Detection**: Monitoring track occupancy via R-BUS sensors
+*      rbus_address = group * 100 + (modul + 1) * 10 + channel + 1
 
 ***
 
