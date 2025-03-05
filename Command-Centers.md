@@ -9,14 +9,15 @@ The command center settings can be accessed by clicking the command center icon.
 - ✅ **Turnouts**
 - ✅ **Basic Accessory Decoders**
 - ✅ **R-BUS Occupancy Detection**: Monitoring track occupancy via R-BUS sensors
-*      rbus_address = group * 100 + (modul + 1) * 10 + channel + 1
-
-***
+```ts
+rbus_address = group * 100 + (modul + 1) * 10 + channel + 1
+```
 
 ## DCC-EX (TCP)
 ⚠️**Note:** The turnouts must be preconfigured in DCC-EX, either stored in the EEPROM or defined in myAutomations.h⚠️
-- ✅ **Locomotives**: ```<t cab speed dir>```
-- ✅ **Locomotive Functions**: ```<F cab funct state>```
-- ✅ **Turnouts**: ```<T id state>```
-- ✅ **Basic Accessory Decoders**: ```<a linear_addr activate>```
+- ✅ **Locomotives**: `<t cab speed dir>`
+- ✅ **Locomotive Functions**: `<F cab funct state>`
+- ✅ **Turnouts**: `<T id state>`
+- ✅ **Basic Accessory Decoders**: `<a linear_addr activate>`
+- ✅ **Sensors**: `<Q id>` `<q id>`
 
