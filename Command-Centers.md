@@ -20,4 +20,5 @@ rbus_address = group * 100 + (modul + 1) * 10 + channel + 1
 - ✅ **Turnouts**: `<T id state>`
 - ✅ **Basic Accessory Decoders**: `<a linear_addr activate>`
 - ✅ **Sensors**: `<Q id>` `<q id>`
+- ✅ **Output**: `<Z id state>`
 
