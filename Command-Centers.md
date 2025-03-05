@@ -30,7 +30,7 @@ For example:
 address/id: 10 
 length: 2  
 red bits: 0b10  
-signal will be red:
+clicking on the red signal will send:
 <Z 10 0>  
 <Z 11 1>  
 ```
