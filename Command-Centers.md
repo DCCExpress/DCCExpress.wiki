@@ -14,7 +14,7 @@ rbus_address = group * 100 + (modul + 1) * 10 + channel + 1
 ```
 
 ## DCC-Ex
-⚠️**Note:** Turnouts, sensors must be preconfigured in DCC-EX, either stored in the EEPROM or defined in myAutomations.h⚠️
+⚠️**Note:** Turnouts, sensors, etc. must be preconfigured in DCC-EX, either stored in the EEPROM or defined in myAutomations.h⚠️
 - ✅ **Locomotives**: `<t cab speed dir>`
 - ✅ **Locomotive Functions**: `<F cab funct state>`
 - ✅ **Turnouts**: `<T id state>`
