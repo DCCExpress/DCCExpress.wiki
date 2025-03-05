@@ -22,3 +22,15 @@ rbus_address = group * 100 + (modul + 1) * 10 + channel + 1
 - ✅ **Sensors**: `<Q id>` `<q id>`
 - ✅ **Output**: `<Z id state>`
 
+In DCC-Ex, railway signals and push buttons can currently operate in two different modes. Commands can be sent either as an accessory decoder command `<a addr state>` or as an output command `<Z id state>`. This setting can be selected in the properties of the respective device.
+
+The meaning of the bits is that they control the output of the corresponding numbered address.
+For example:
+`
+address/id: 50
+length: 2
+bits: 0b01  
+<Z 50 1>  
+<Z 51 0>
+`
+![Main](https://github.com/jungervin/DCCExpress/blob/main/web/DCCExpreesImages/dcc-ex-signal-settings-output.png)
