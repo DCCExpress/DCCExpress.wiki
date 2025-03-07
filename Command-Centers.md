@@ -14,13 +14,13 @@ rbus_address = group * 100 + (modul + 1) * 10 + channel + 1
 ```
 
 ## DCC-Ex
-⚠️**Note:** Turnouts, sensors, etc. must be preconfigured in DCC-EX, either stored in the EEPROM or defined in myAutomations.h⚠️
+⚠️**Note:** Turnouts, sensors, etc. must be preconfigured in DCC-EX, either stored in the EEPROM or defined in myAutomations.h, or choose basic accessory decoder⚠️
 - ✅ **Locomotives**: `<t cab speed dir>`
 - ✅ **Locomotive Functions**: `<F cab funct state>`
-- ✅ **Turnouts**: `<T id state>`
+- ✅ **Turnouts**: `<T id state>` or `<a linear_addr activate>`
 - ✅ **Basic Accessory Decoders**: `<a linear_addr activate>`
 - ✅ **Sensors**: `<Q id>` `<q id>`
-- ✅ **Output**: `<Z id state>`
+- ✅ **Output**: `<Z id state>` or `<a linear_addr activate>`
 
 In DCC-Ex, railway signals and push buttons can currently operate in two different modes. Commands can be sent either as an accessory decoder command `<a addr state>` or as an output command `<Z id state>`. This setting can be selected in the properties of the respective device.
 
