@@ -3,3 +3,6 @@ If you choose serial port communication, make sure you have installed the approp
 ⚠️Don't forget, if you plug the serial port cable into a different USB port, the port name will change!⚠️
 
 ![Picture](https://raw.githubusercontent.com/jungervin/DCCExpress/refs/heads/main/web/DCCExpreesImages/windDeviceManager.png)
+
+![Picture](https://github.com/jungervin/DCCExpress/blob/main/web/DCCExpreesImages/serialPortSettings.png)
+
