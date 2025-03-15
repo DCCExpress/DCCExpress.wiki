@@ -24,6 +24,9 @@ rbus_address = group * 100 + (modul + 1) * 10 + channel + 1
 - ✅ **Signals**: `<Z id state>` or `<a linear_addr activate>`
 - ✅ **Buttons**: `<Z id state>` or `<a linear_addr activate>`
 
+[[Command-Centers/Serialport]]
+
+
 In DCC-Ex, railway signals, turnouts and push buttons can currently operate in two different modes. Commands can be sent either as an accessory decoder command `<a linear_addr state>` or as an output command `<Z id state>`. This setting can be selected in the properties of the respective device.
 
 #### The meaning of the Signal bits is that they control the output of the corresponding numbered address.
