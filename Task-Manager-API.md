@@ -2,6 +2,10 @@
 
 The Task Manager is responsible for managing automated tasks in the railway control software. It provides various functions for controlling locomotives, turnouts, routes, sensors, and other related operations. The following is a list of available functions and their descriptions.
 
+### Task Creation and Loading
+
+Tasks are created in the DCCExpress/dist/scheduler.js file. To load a task, click on the Scheduler icon in the program. This triggers a syntax check, and if the file is valid, it is loaded into the system.
+
 ## Properties
 
 * `autoStart: boolean`
