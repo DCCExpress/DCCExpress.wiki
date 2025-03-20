@@ -38,9 +38,9 @@ Stops the assigned locomotive.
 
 Activates or deactivates a specific function of the locomotive.
 
-* `setFunctionMs(fn: number, on: boolean, wait: number)`
+* `setFunctionMs(fn: number, on: boolean, duration: number)`
 
-Activates or deactivates a function of the locomotive with a specified delay.
+Activates the locomotive function for the specified duration
 
 ## Turnout Control
 
@@ -68,7 +68,7 @@ Pauses execution until a specified sensor is triggered (on or off).
 
 ## Route and Schedule Control
 
-* `setRoute(route: string)`
+* `setRoute(routeName: string)`
 
 Sets a predefined route for the locomotive.
 
