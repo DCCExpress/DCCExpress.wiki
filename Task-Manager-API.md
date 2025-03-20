@@ -98,15 +98,12 @@ if (!Api.tasks.getTask("Task1")) {
 
     task.autoStart = true
     task.finishOnComplete = true
+
     task.setLoco(10)
-    
-    // task.waitForSensor(6, true)
-    // task.playSound("mav_szignal.mp3")
     
     // ==========================================
     //  Szfvár P3 <=== P2 <== Szabadbattyán P3
     // ==========================================
-    //task.waitForMinute(5)
     task.label("◀️◀️ Fehérvárra")
     task.startAtMinutes([5, 15, 25, 35, 45, 55])
     task.setRoute("routeSwitch112")
@@ -130,14 +127,9 @@ if (!Api.tasks.getTask("Task1")) {
     task.delay(2500)
     task.stopLoco()
 
-    
-
-    //task.waitMs(10000, 20000)
-
     // ==========================================
     //  Szfvár P3 ==> P1 ==> Szabadbattyán P3
     // ==========================================
-    //task.waitForMinute(5)
     task.label("▶️▶️ Battyánba")
     task.startAtMinutes([0, 10, 20, 30, 40, 50])
     task.setRoute("routeSwitch113")
@@ -165,6 +157,5 @@ if (!Api.tasks.getTask("Task1")) {
     task.waitMs(10000, 20000)
 
     task.restart()
-
 }
 ```
