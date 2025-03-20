@@ -76,6 +76,34 @@ Sets a predefined route for the locomotive.
 
 Schedules the task to start at specific minute values.
 
+## Conditional Execution
+* `ifClosed(address: number)`
+
+Executes the following steps only if the turnout at the given address is closed.
+
+* `ifOpen(address: number)`
+
+Executes the following steps only if the turnout at the given address is open.
+
+* `else()`
+
+Defines an alternative execution path if the previous `ifClosed` or `ifOpen` condition is not met.
+
+* `endIf()`
+
+Marks the end of a conditional execution block.
+
+
+## Flow Control
+* `goto(label: string)`
+
+Jumps to the specified labeled step within the task.
+
+* `break(text: string = "")`
+
+Stops execution at the current step.
+
+
 ## Miscellaneous
 
 * `playSound(filename: string)`
