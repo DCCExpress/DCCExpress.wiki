@@ -78,7 +78,7 @@ Schedules the task to start at specific minute values.
 
 * `playSound(filename: string)`
 
-Plays an audio file with the given filename.
+Plays an audio file from the audio/ directory. The provided filename should match an existing file in this folder.
 
 * `label(text: string)`
 
