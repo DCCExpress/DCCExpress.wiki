@@ -1,5 +1,3 @@
-# Task Manager API Documentation
-
 ## Overview
 
 The Task Manager is responsible for managing automated tasks in the railway control software. It provides various functions for controlling locomotives, turnouts, routes, sensors, and other related operations. The following is a list of available functions and their descriptions.
