@@ -56,6 +56,84 @@ Changes the state of a turnout (switch) to open or closed.
 
 Changes the state of a turnout with a specified delay.
 
+* `ifClosed(address: number)`
+
+Executes the following steps only if the turnout at the given address is closed.
+
+* `ifOpen(address: number)`
+
+Executes the following steps only if the turnout at the given address is open.
+
+## Output and Accessory Control
+
+* `setOutput(address: number, on: boolean)`
+
+Sets a general output (e.g., light or relay) to ON or OFF.
+
+* `ifOutputIsOn(address: number)`
+
+Executes the following steps only if the output is ON.
+
+* `ifOutputIsOff(address: number)`
+
+Executes the following steps only if the output is OFF.
+
+* `setAccessory(address: number, on: boolean)`
+
+Sets an accessory (e.g., animation, smoke generator) to ON or OFF.
+
+* `ifAccessoryIsOn(address: number)`
+
+Executes the following steps only if the accessory is ON.
+
+* `ifAccessoryIsOff(address: number)`
+
+Executes the following steps only if the accessory is OFF.
+
+## Signal Control
+
+* `setSignalGreen(address: number)`
+
+Sets the signal to green.
+
+* `ifSignalIsGreen(address: number)`
+
+Executes the following steps only if the signal is green.
+
+* `setSignalRed(address: number)`
+
+Sets the signal to red.
+
+* `ifSignalIsRed(address: number)`
+
+Executes the following steps only if the signal is red.
+
+* `setSignalYellow(address: number)`
+
+Sets the signal to yellow.
+
+* `ifSignalIsYellow(address: number)`
+
+Executes the following steps only if the signal is yellow.
+
+* `setSignalWhite(address: number)`
+
+Sets the signal to white.
+
+* `ifSignalIsWhite(address: number)`
+
+Executes the following steps only if the signal is white.
+
+## Sensor Conditions
+
+* `ifSensorIsOn(address: number)`
+
+Executes the following steps only if the sensor is ON.
+
+* `ifSensorIsOff(address: number)`
+
+Executes the following steps only if the sensor is OFF.
+
 ## Timing and Waiting
 
 * `delay(ms: number)`
@@ -81,22 +159,8 @@ Sets a predefined route for the locomotive.
 Schedules the task to start at specific minute values.
 
 ## Conditional Execution
-* `ifClosed(address: number)`
 
-Executes the following steps only if the turnout at the given address is closed.
-
-* `ifOpen(address: number)`
-
-Executes the following steps only if the turnout at the given address is open.
-
-* `else()`
-
-Defines an alternative execution path if the previous `ifClosed` or `ifOpen` condition is not met.
-
-* `endIf()`
-
-Marks the end of a conditional execution block.
-
+Conditional statements allow you to execute steps based on logic. `ifXXX()` and `ifXXX()–else()` structures must always be closed using the `endIf()` instruction to define the end of the conditional block.
 
 ## Flow Control
 * `goto(label: string)`
